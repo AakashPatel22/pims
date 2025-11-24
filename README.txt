@@ -4,8 +4,8 @@
 This project implements a modular Node.js backend for a Pharmacy Inventory and Prescription Management System (PIMS). The core goal is to demonstrate the effectiveness of a comprehensive test suite using mutation testing with Stryker Mutator.
 
 ## Team Members
-- [Team Member 1 Name & Roll No]
-- [Team Member 2 Name & Roll No]
+- [Aakash]
+- [Harsh]
 
 ## Modules
 1. **prescriptionValidator.js**: Core business logic for verifying prescription details (dosage, age, interactions).
